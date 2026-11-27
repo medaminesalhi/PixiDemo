@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Système | PixiDemo{% endblock %}
+{% block content %}
+<section>
+    <h1>Informations système</h1>
+    <p>Informations de l'instance qui répond à cette requête.</p>
+    <div class="grid">
+        <article><small>Statut</small><strong class="up">UP</strong></article>
+        <article><small>Hostname</small><strong>{{ hostname }}</strong></article>
+        <article><small>Version Python</small><strong>{{ python_version }}</strong></article>
+        <article><small>Version application</small><strong>{{ version }}</strong></article>
+    </div>
+    <p>API Health Check : <a href="{{ url_for('health') }}">/health</a></p>
+</section>
+{% endblock %}

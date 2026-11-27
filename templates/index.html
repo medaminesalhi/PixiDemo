@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Accueil | PixiDemo{% endblock %}
+{% block content %}
+<section class="hero">
+    <span class="status">● Application opérationnelle</span>
+    <h1>Bienvenue sur PixiDemo</h1>
+    <p>Application de validation du déploiement DevOps.</p>
+    <div class="grid three">
+        <article>Python Flask</article>
+        <article>Docker</article>
+        <article>Version {{ version }}</article>
+    </div>
+    <a class="button" href="{{ url_for('system') }}">Voir le système</a>
+</section>
+{% endblock %}

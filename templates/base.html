@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}PixiDemo{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header><nav>
+        <a class="brand" href="{{ url_for('home') }}">Pixi<span>Demo</span></a>
+        <div class="links"><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>Accueil</a><a href="{{ url_for('system') }}" {% if request.endpoint == 'system' %}aria-current="page"{% endif %}>Système</a></div>
+    </nav></header>
+    <main>{% block content %}{% endblock %}</main>
+    <footer>PixiDemo · Validation du déploiement DevOps</footer>
+</body>
+</html>
